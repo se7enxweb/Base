@@ -2,7 +2,7 @@
 
 The Base package provides the basic infrastructure that all packages rely on. Therefore every component relies on this package.
 
-This is the Exponential fork of [zetacomponents/Base](https://github.com/zetacomponents/Base),
+This is the Exponential Components fork of [zetacomponents/Base](https://github.com/zetacomponents/Base),
 maintained by 7x (se7en.x) and the Exponential Foundation for Exponential and anyone else
 who uses the Zeta Components Base component on current PHP versions. All credit for the
 component goes to the Zeta Components authors listed in `composer.json` and `CREDITS`;
